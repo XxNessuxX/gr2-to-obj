@@ -1,5 +1,9 @@
 # gr2_to_obj
 
+<img src="assets/logo.png" width="128" alt="gr2_to_obj logo">
+
+[![Download](https://img.shields.io/github/v/release/XxNessuxX/gr2-to-obj)](https://github.com/XxNessuxX/gr2-to-obj/releases)
+
 Convert Granny `.GR2` 3D models to OBJ + MTL + PNG textures.
 
 Created by **Xx_Nessu_xX** — Copyright (c) 2026 Xx_Nessu_xX — Version 1.0.0
@@ -7,6 +11,12 @@ Created by **Xx_Nessu_xX** — Copyright (c) 2026 Xx_Nessu_xX — Version 1.0.0
 Built to restore the unpublished Worlds Inc. horse racing track world,
 whose objects are Granny `.GR2` files. One program, no other tools
 needed at runtime (except `granny2.dll` for textures, see below).
+
+## Download
+
+Get the latest Windows `.exe` from the
+[Releases page](https://github.com/XxNessuxX/gr2-to-obj/releases).
+Place `granny2.dll` next to it for textures.
 
 ## What it does
 
@@ -109,27 +119,6 @@ MD5 `6f403e1359bbc6b5f23b2def240e4c3c`).
 - `gr2_to_obj/convert.py` — one file / batch conversion.
 - `gr2_to_obj/cli.py` — command line interface.
 - `gr2_to_obj/gui.py` — tkinter GUI (Convert and About tabs).
-
-## Building the .exe (Windows)
-
-Requires **32-bit Python 3.11** (the DLL is 32-bit) and PyInstaller.
-Install the 32-bit Python from python.org (Windows installer (32-bit)),
-then install the dependencies into that Python and run the build:
-
-```
-py -3.11-32 -m pip install Pillow pyinstaller
-build_exe.bat
-```
-
-That produces `dist\gr2_to_obj.exe` with the horse-head icon
-(`assets\gr2_to_obj.ico`) and version info (author Xx_Nessu_xX,
-Copyright (c) 2026). The exe is built with a console so the CLI
-works; when double-clicked (no arguments) it hides its own console
-and opens the GUI. Place `granny2.dll` next to the exe.
-
-The GitHub Actions workflow (`.github/workflows/build-exe.yml`) does
-the same build on every release: 32-bit Python 3.12, PyInstaller,
-artifact `gr2_to_obj.exe`. The DLL is deliberately **not** bundled.
 
 ## Tests
 
